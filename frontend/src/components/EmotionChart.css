@@ -1,0 +1,162 @@
+.emotion-chart {
+    position: relative;
+}
+
+.emotion-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xl);
+}
+
+.chart-section {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xl);
+}
+
+.dominant-emotion {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.dominant-label {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+}
+
+.dominant-value {
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding: var(--spacing-sm) var(--spacing-lg);
+    color: white;
+}
+
+.section-label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: var(--spacing-md);
+}
+
+.emotion-tags-section {
+    padding-top: var(--spacing-lg);
+    border-top: 1px solid var(--border-color);
+}
+
+.emotion-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-sm);
+}
+
+/* Manipulation Section */
+.manipulation-section {
+    padding: var(--spacing-lg);
+    background: var(--bg-secondary);
+    border-radius: var(--radius-md);
+}
+
+.manipulation-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-md);
+}
+
+.manipulation-header .section-label {
+    margin-bottom: 0;
+}
+
+.manipulation-badge {
+    padding: var(--spacing-xs) var(--spacing-md);
+    font-size: 0.75rem;
+    font-weight: 700;
+    border-radius: var(--radius-full);
+}
+
+.manipulation-badge.danger {
+    background: var(--danger-bg);
+    color: var(--danger);
+}
+
+.manipulation-badge.warning {
+    background: var(--warning-bg);
+    color: var(--warning);
+}
+
+.manipulation-badge.success {
+    background: var(--success-bg);
+    color: var(--success);
+}
+
+.manipulation-meter {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-md);
+}
+
+.manipulation-meter .score-bar {
+    flex: 1;
+}
+
+.manipulation-value {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    min-width: 50px;
+    text-align: right;
+}
+
+.manipulation-description {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+
+/* Intensity Section */
+.intensity-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding-top: var(--spacing-lg);
+    border-top: 1px solid var(--border-color);
+}
+
+.intensity-label {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.intensity-badge {
+    padding: var(--spacing-xs) var(--spacing-md);
+    font-size: 0.8rem;
+    font-weight: 600;
+    border-radius: var(--radius-full);
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+}
+
+.intensity-badge.high {
+    background: var(--danger-bg);
+    color: var(--danger);
+}
+
+.intensity-badge.medium {
+    background: var(--warning-bg);
+    color: var(--warning);
+}
+
+.intensity-badge.low {
+    background: var(--success-bg);
+    color: var(--success);
+}
+
+@media (max-width: 600px) {
+    .chart-section {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Credibility Analyzer</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+    <div class="popup-container">
+        <!-- Header -->
+        <header class="popup-header">
+            <h1>🔍 News Analyzer</h1>
+            <p class="subtitle">AI-Powered Credibility Check</p>
+        </header>
+
+        <!-- Status Section -->
+        <div id="status-section" class="section">
+            <div id="connection-status" class="status-badge connecting">
+                Checking connection...
+            </div>
+        </div>
+
+        <!-- Main Actions -->
+        <div class="section actions">
+            <button id="analyze-btn" class="btn btn-primary" disabled>
+                <span class="btn-icon">🔬</span>
+                Analyze This Page
+            </button>
+            <button id="history-btn" class="btn btn-secondary">
+                <span class="btn-icon">📊</span>
+                View History
+            </button>
+        </div>
+
+        <!-- Results Section (hidden by default) -->
+        <div id="results-section" class="section hidden">
+            <h3>Analysis Results</h3>
+
+            <div class="result-card">
+                <div class="result-header">
+                    <span class="result-icon">📊</span>
+                    <span class="result-label">Credibility</span>
+                </div>
+                <div class="result-value">
+                    <span id="credibility-score">--</span>%
+                </div>
+                <div id="credibility-bar" class="score-bar">
+                    <div class="score-fill" style="width: 0%"></div>
+                </div>
+            </div>
+
+            <div class="result-card">
+                <div class="result-header">
+                    <span class="result-icon">⚖️</span>
+                    <span class="result-label">Bias</span>
+                </div>
+                <div id="bias-value" class="bias-indicator">--</div>
+            </div>
+
+            <div class="result-card">
+                <div class="result-header">
+                    <span class="result-icon">😨</span>
+                    <span class="result-label">Dominant Emotion</span>
+                </div>
+                <div id="emotion-value" class="emotion-tag">--</div>
+            </div>
+
+            <div class="result-card">
+                <div class="result-header">
+                    <span class="result-icon">⚠️</span>
+                    <span class="result-label">Risk Level</span>
+                </div>
+                <div id="risk-value" class="risk-badge">--</div>
+            </div>
+
+            <button id="view-full-btn" class="btn btn-link">
+                View Full Report →
+            </button>
+        </div>
+
+        <!-- Loading Section -->
+        <div id="loading-section" class="section hidden">
+            <div class="spinner"></div>
+            <p>Analyzing article...</p>
+        </div>
+
+        <!-- Error Section -->
+        <div id="error-section" class="section hidden">
+            <div class="error-icon">⚠️</div>
+            <p id="error-message"></p>
+            <button id="retry-btn" class="btn btn-secondary">Retry</button>
+        </div>
+
+        <!-- Footer -->
+        <footer class="popup-footer">
+            <a href="http://localhost:3000" target="_blank">Open Dashboard</a>
+            <span class="separator">|</span>
+            <a href="#" id="settings-link">Settings</a>
+        </footer>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
